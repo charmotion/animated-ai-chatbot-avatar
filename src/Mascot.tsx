@@ -25,7 +25,7 @@ type Props = {
 export function Mascot({ character = "kiko", mood, accents = true, size = 320 }: Props) {
   const { rive, RiveComponent } = useRive({
     src: rivUrl(character),
-    stateMachines: "CharacterViewModelMachine",
+    stateMachine: "CharacterViewModelMachine",
     autoplay: true,
   });
 
